@@ -1,0 +1,191 @@
+/*--- umum ---*/
+.white{
+    color: white;
+}
+
+.left{
+    float: left;
+}
+.right{
+    float: right;
+}
+.margin{
+    margin: 0px;
+}
+
+.clear{
+    clear: both;
+}
+/* --Welcome--*/
+.one{
+    text-align: center;
+    background-color: dimgray;
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    margin-top: 100px;
+    border-style: solid;
+    border-radius: 20px;
+}
+.two{
+    padding: 50px;
+    color: white;
+}
+.three{
+    text-decoration: none;
+    border-style: solid;
+    color: black;
+    font-size: larger;
+    padding: 10px;
+    border-color: white;
+    background-color: white;
+    border-radius: 5px;
+}
+
+/* ---login---*/
+.log{
+     text-align: center;
+    background-color: dimgray;
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    margin-top: 100px;
+    border-style: solid;
+    border-radius: 20px;
+}
+.input{
+    margin: 5px;
+    width: 300px;
+    display: flex;
+    margin-left:45px;
+    height: 30px;
+    border-color: darkslategray;
+    border-left: solid;
+    border-radius: 10px;
+
+}
+.all{
+    margin-top: 50px;
+}
+.linkkk{
+    margin-top: 40px;
+}
+.ten{
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 10px;
+    border-color: white;
+    font-size: larger;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: white;
+    color: black;
+}
+.nine{
+    margin-top: 60px;
+}
+
+
+/*--- sign up ---*/
+.input5{
+    display: flex;
+    margin: 0 auto;
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border-color: black;
+}
+.dog{
+    background-color: dimgray;
+    width: 400px;
+    height: 500px;
+    border-radius: 10px;
+    margin-left: 540px;
+    text-align: center;
+    border-color: black;
+}
+.yo{
+    margin-top: 100px;
+    padding: 50px;
+}
+.ya{
+    margin: 20px;
+    width: 100px;
+    padding: 10px;
+    text-align: center;
+    margin-left: 100px;
+}
+.aku{
+    margin-top: 50px;
+}
+.linka{
+    border-style: solid;
+    border-radius: 10px;
+    border-width: 10px;
+    border-color: white;
+    font-size: larger;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: white;
+    color: black;
+}
+
+/*---dash---*/
+.dash{
+    height: 700px;
+    width: 350px;
+    background-color: cadetblue;
+}
+.hey{
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+    color: black;
+    background-color: slategray;
+    border-radius: 5px;
+    border-style: solid;
+    padding: 5px;
+}
+
+.content{
+    margin: 800px;
+    text-align: center;
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.out{
+    text-align: center;
+    margin-top: 50px;
+    font-size: x-large;
+}
+.in{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-color: slategray;
+    border-style: solid;
+    background-color: slategray;
+    border-radius: 5px;
+    padding-left: 70px;
+    padding-right: 70px;
+}
+.content1{
+    margin-left: 500px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

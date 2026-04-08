@@ -1,0 +1,3 @@
+# LKS2026_GigihFajarAkbarR_Smkn1Purwosari
+# LKS2026_GigihFajarAkbarR_Smkn1Purwosari
+# LKS2026_GigihFajarAkbarR_Smkn1Purwosari_1
